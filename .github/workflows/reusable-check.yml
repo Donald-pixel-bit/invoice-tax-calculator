@@ -1,0 +1,12 @@
+name: Reusable Tax Check
+
+on:
+  workflow_call:
+
+jobs:
+  verify-tax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run tax calculation assertions
+        run: python3 tax.py
