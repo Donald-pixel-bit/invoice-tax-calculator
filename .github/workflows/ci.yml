@@ -1,0 +1,7 @@
+name: Main Tax CI
+
+on: [push, pull_request]
+
+jobs:
+  call-reusable-check:
+    uses: ./.github/workflows/reusable-check.yml
